@@ -1,6 +1,6 @@
 using System;
 
-class MethodOverloadingDemo{
+class MethodOverloadingDemo : Object{
 	public void run(){
 		Console.WriteLine("Mark Runs");
 	}
